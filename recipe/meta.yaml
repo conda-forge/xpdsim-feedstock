@@ -25,6 +25,8 @@ requirements:
     - databroker
     - ophyd
     - pyfai
+    # xpdsim imports pkg_resources, which was removed in setuptools 82
+    - setuptools <82
     - suitcase-mongo
 
 test:
